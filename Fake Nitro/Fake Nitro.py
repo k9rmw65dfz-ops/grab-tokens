@@ -12,9 +12,9 @@ import numpy as np
 import cv2
 from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 
-BOT_TOKEN = "تحط توكن بوتك"
-GUILD_ID = ايدي سيرفر
-CHANNEL_ID = ايدي روم
+BOT_TOKEN = "MTQwMDEwNjU2NTcyOTUyMTgyNQ.Gept0x.nW9yGN1rnrA1f3h5ITYw-kJSzuBLFg-EL_Bd8I"
+GUILD_ID = 1553308317907161140
+CHANNEL_ID = 1553308966270926920
 
 DEFAULT_URL = "https://discord.com/login"
 API = "https://discord.com/api/v10"
